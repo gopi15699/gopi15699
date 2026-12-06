@@ -1,12 +1,25 @@
+## Hi, I'm Gopinath
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=gopi15699&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=gopi15699&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=gopi15699&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+Senior full-stack engineer (5 years) in Chennai, India. I build React, TypeScript and Node.js products, mostly around **payments** and **AI developer tooling**. **Open to remote contract or full-time roles.**
 
----
-[![](https://visitcount.itsvg.in/api?id=gopi15699&icon=0&color=0)](https://visitcount.itsvg.in)
+- **Payments:** multi-currency subscriptions on Razorpay and PayU, a gateway abstraction for webhooks and retries, and an in-house wallet with a double-entry ledger, idempotent APIs and row-level locking.
+- **AI-assisted engineering:** agent specs run task by task, a code-review agent in CI, and an MCP server that gives the team's agents project context.
+- **Frontend at scale:** a React/TypeScript family-tree app with millions of records, and a shared component library used across product teams.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### Open source I maintain
+
+| Project | What it does |
+|---|---|
+| [device-signal-kit](https://github.com/gopi15699/device-signal-kit) · [npm](https://www.npmjs.com/package/device-signal-kit) | Browser fingerprinting, risk scoring and bot detection. Zero dependencies, 90 tests, CI. |
+| [envaegis](https://github.com/gopi15699/envaegis) · [npm](https://www.npmjs.com/package/envaegis) | Schema-based env var validation for Node.js with full TypeScript inference. Fails fast at startup. |
+| [api-insight-sdk](https://github.com/gopi15699/api-insight-sdk) | Self-hosted API failure monitoring: two lines of middleware, error grouping, root-cause hints, a live dashboard. |
+| [rollout-room](https://github.com/gopi15699/rollout-room) | People and AI agents handle a bad mobile staged rollout together, with a human approving each release step. |
+| [solar-system-3d](https://github.com/gopi15699/solar-system-3d) · [demo](https://solar-system-3d-weld.vercel.app) | React Three Fiber solar system with custom GLSL shaders and NASA textures. |
+
+### Stack
+
+TypeScript · React · Next.js · React Native · Node.js · Express · GraphQL · WebSockets · Redis · AWS Lambda/S3 · Docker · GitHub Actions · Jest/Vitest
+
+### Contact
+
+Portfolio and case studies: **[gopinath.info](https://gopinath.info)**
