@@ -1,25 +1,31 @@
-## Hi, I'm Gopinath
+<a href="https://gopinath.info"><img src="assets/hero.svg" width="100%" alt="Gopinath Natarajan, tech lead and senior full-stack engineer in Chennai, India. Open to remote roles."></a>
 
-Senior full-stack engineer (5 years) in Chennai, India. I build React, TypeScript and Node.js products, mostly around **payments** and **AI developer tooling**. **Open to remote contract or full-time roles.**
+Tech lead and senior full-stack engineer (5 years) in Chennai, India. I build React, TypeScript and Node.js products, mostly around **payments** and **AI developer tooling**. **Open to remote contract or full-time roles.**
 
 - **Payments:** multi-currency subscriptions on Razorpay and PayU, a gateway abstraction for webhooks and retries, and an in-house wallet with a double-entry ledger, idempotent APIs and row-level locking.
-- **AI-assisted engineering:** agent specs run task by task, a code-review agent in CI, and an MCP server that gives the team's agents project context.
-- **Frontend at scale:** a React/TypeScript family-tree app with millions of records, and a shared component library used across product teams.
+- **AI-assisted engineering:** agent specs run task by task in Kiro, a code-review agent in CI, an MCP server that gives the team's agents project context, and Python agents on LangChain and LangGraph.
+- **Frontend at scale:** a React/TypeScript family-tree app with millions of records, a shared component library used across product teams, and a Next.js 16 App Router rebuild with Playwright and axe-core checks.
 
 ### Open source I maintain
 
-| Project | What it does |
-|---|---|
-| [device-signal-kit](https://github.com/gopi15699/device-signal-kit) · [npm](https://www.npmjs.com/package/device-signal-kit) | Browser fingerprinting, risk scoring and bot detection. Zero dependencies, 90 tests, CI. |
-| [envaegis](https://github.com/gopi15699/envaegis) · [npm](https://www.npmjs.com/package/envaegis) | Schema-based env var validation for Node.js with full TypeScript inference. Fails fast at startup. |
-| [api-insight-sdk](https://github.com/gopi15699/api-insight-sdk) | Self-hosted API failure monitoring: two lines of middleware, error grouping, root-cause hints, a live dashboard. |
-| [rollout-room](https://github.com/gopi15699/rollout-room) | People and AI agents handle a bad mobile staged rollout together, with a human approving each release step. |
-| [solar-system-3d](https://github.com/gopi15699/solar-system-3d) · [demo](https://solar-system-3d-weld.vercel.app) | React Three Fiber solar system with custom GLSL shaders and NASA textures. |
+<p>
+<a href="https://github.com/gopi15699/device-signal-kit"><img src="assets/card-device-signal-kit.svg" width="49%" alt="device-signal-kit: browser fingerprinting, risk scoring and bot detection with zero dependencies. npm, TypeScript, 90 tests."></a>
+<a href="https://github.com/gopi15699/envaegis"><img src="assets/card-envaegis.svg" width="49%" alt="envaegis: schema-based env var validation for Node.js with full TypeScript inference. Fails fast at startup."></a>
+</p>
+<p>
+<a href="https://github.com/gopi15699/api-insight-sdk"><img src="assets/card-api-insight-sdk.svg" width="49%" alt="api-insight-sdk: self-hosted API failure monitoring with two lines of middleware, error grouping, root-cause hints and a live dashboard."></a>
+<a href="https://github.com/gopi15699/rollout-room"><img src="assets/card-rollout-room.svg" width="49%" alt="rollout-room: people and AI agents handle a bad staged mobile rollout, with a human approving each step."></a>
+</p>
+<p>
+<a href="https://solar-system-3d-weld.vercel.app"><img src="assets/card-solar-system-3d.svg" width="99%" alt="solar-system-3d: React Three Fiber solar system with custom GLSL shaders and NASA textures. Live demo."></a>
+</p>
+
+On npm: [device-signal-kit](https://www.npmjs.com/package/device-signal-kit), [envaegis](https://www.npmjs.com/package/envaegis). Source for the 3D demo: [solar-system-3d](https://github.com/gopi15699/solar-system-3d).
 
 ### Stack
 
-TypeScript · React · Next.js · React Native · Node.js · Express · GraphQL · WebSockets · Redis · AWS Lambda/S3 · Docker · GitHub Actions · Jest/Vitest
+<img src="assets/stack.svg" width="99%" alt="Stack: TypeScript, JavaScript, Python, React 19, Next.js 16, React Native, Redux Toolkit, Tailwind CSS, Three.js, React Three Fiber, GSAP, Framer Motion, Node.js, Express, GraphQL, REST, WebSockets, Claude Code, Kiro, MCP servers, LangChain, LangGraph, Amazon Q, Razorpay, PayU, MongoDB, Redis, AWS Lambda, S3, Docker, Vercel, GitHub Actions, Playwright, Jest, Vitest">
 
 ### Contact
 
-Portfolio and case studies: **[gopinath.info](https://gopinath.info)**
+<a href="https://gopinath.info"><img src="assets/contact.svg" width="99%" alt="Hiring for payments or AI tooling? Visit gopinath.info"></a>

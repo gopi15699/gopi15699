@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="210" viewBox="0 0 600 210" role="img" aria-label="envaegis: Schema-based env var validation for Node.js with full TypeScript inference.">
+<style>
+  .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+  .mono { font-family: 'SF Mono', SFMono-Regular, ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace; }
+  @keyframes sweep { from { stroke-dashoffset: 1000; } to { stroke-dashoffset: 0; } }
+  @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+  .sweep { stroke-dasharray: 140 860; animation: sweep 9s linear infinite; }
+  .pulse { stroke-dasharray: 70 930; animation: sweep 5s linear infinite; }
+  .blink { animation: blink 1s step-end infinite; }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .sweep, .pulse { stroke-dasharray: none; opacity: .25; } }
+</style>
+<defs>
+  <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#22D3EE"/><stop offset=".3" stop-color="#3B82F6"/>
+    <stop offset=".55" stop-color="#8B5CF6"/><stop offset=".8" stop-color="#EC4899"/>
+    <stop offset="1" stop-color="#FB923C"/>
+  </linearGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#1C2547"/></pattern>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  
+</defs>
+<rect x="0" y="0" width="600" height="210" rx="18" fill="#0D1328"/>
+<path d="M18.75,0.75 H581.25 A18,18 0 0 1 599.25,18.75 V191.25 A18,18 0 0 1 581.25,209.25 H18.75 A18,18 0 0 1 0.75,191.25 V18.75 A18,18 0 0 1 18.75,0.75 Z" fill="none" stroke="#1C2547" stroke-width="1.5"/>
+<path d="M18.75,0.75 H581.25 A18,18 0 0 1 599.25,18.75 V191.25 A18,18 0 0 1 581.25,209.25 H18.75 A18,18 0 0 1 0.75,191.25 V18.75 A18,18 0 0 1 18.75,0.75 Z" pathLength="1000" fill="none" stroke="url(#brand)" stroke-width="1.5" stroke-linecap="round" class="sweep" style="animation-delay:-3s"/><text x="32" y="58" class="sans" font-size="28" font-weight="700" fill="#E6EAF5">envaegis</text><text x="32" y="100" class="sans" font-size="18" fill="#8A93B2">Schema-based env var validation for</text><text x="32" y="127" class="sans" font-size="18" fill="#8A93B2">Node.js with full TypeScript inference.</text><rect x="32" y="158" width="48" height="28" rx="14" fill="none" stroke="#1C2547" stroke-width="1.5"/><text x="56.0" y="177" text-anchor="middle" class="sans" font-size="14" fill="#8A93B2">npm</text><rect x="88" y="158" width="77" height="28" rx="14" fill="none" stroke="#1C2547" stroke-width="1.5"/><text x="126.5" y="177" text-anchor="middle" class="sans" font-size="14" fill="#8A93B2">Node.js</text><rect x="173" y="158" width="179" height="28" rx="14" fill="none" stroke="#1C2547" stroke-width="1.5"/><text x="262.5" y="177" text-anchor="middle" class="sans" font-size="14" fill="#8A93B2">Fails fast at startup</text><style>@keyframes draw { 0% { stroke-dashoffset: 1; } 25%, 80% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 1; } }.check { stroke-dasharray: 1; animation: draw 4s ease-in-out infinite; }</style><path d="M524,34 L558,46 V78 C558,100 542,114 524,122 C506,114 490,100 490,78 V46 Z" fill="#34D399" fill-opacity=".06" stroke="#1C2547" stroke-width="2"/><path d="M524,34 L558,46 V78 C558,100 542,114 524,122 C506,114 490,100 490,78 V46 Z" pathLength="1000" fill="none" stroke="#34D399" stroke-width="2" class="pulse" style="animation-duration:4s"/><path d="M510,78 L521,89 L540,66" pathLength="1" fill="none" stroke="#34D399" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" class="check" filter="url(#glow)"/>
+</svg>

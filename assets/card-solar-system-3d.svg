@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="210" viewBox="0 0 1220 210" role="img" aria-label="solar-system-3d: React Three Fiber solar system with custom GLSL shaders and NASA textures. Runs in the browser.">
+<style>
+  .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+  .mono { font-family: 'SF Mono', SFMono-Regular, ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace; }
+  @keyframes sweep { from { stroke-dashoffset: 1000; } to { stroke-dashoffset: 0; } }
+  @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+  .sweep { stroke-dasharray: 140 860; animation: sweep 9s linear infinite; }
+  .pulse { stroke-dasharray: 70 930; animation: sweep 5s linear infinite; }
+  .blink { animation: blink 1s step-end infinite; }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .sweep, .pulse { stroke-dasharray: none; opacity: .25; } }
+</style>
+<defs>
+  <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#22D3EE"/><stop offset=".3" stop-color="#3B82F6"/>
+    <stop offset=".55" stop-color="#8B5CF6"/><stop offset=".8" stop-color="#EC4899"/>
+    <stop offset="1" stop-color="#FB923C"/>
+  </linearGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#1C2547"/></pattern>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  
+</defs>
+<rect x="0" y="0" width="1220" height="210" rx="18" fill="#0D1328"/>
+<path d="M18.75,0.75 H1201.25 A18,18 0 0 1 1219.25,18.75 V191.25 A18,18 0 0 1 1201.25,209.25 H18.75 A18,18 0 0 1 0.75,191.25 V18.75 A18,18 0 0 1 18.75,0.75 Z" fill="none" stroke="#1C2547" stroke-width="1.5"/>
+<path d="M18.75,0.75 H1201.25 A18,18 0 0 1 1219.25,18.75 V191.25 A18,18 0 0 1 1201.25,209.25 H18.75 A18,18 0 0 1 0.75,191.25 V18.75 A18,18 0 0 1 18.75,0.75 Z" pathLength="1000" fill="none" stroke="url(#brand)" stroke-width="1.5" stroke-linecap="round" class="sweep" style="animation-delay:-4.5s"/><text x="32" y="58" class="sans" font-size="28" font-weight="700" fill="#E6EAF5">solar-system-3d</text><text x="32" y="100" class="sans" font-size="18" fill="#8A93B2">React Three Fiber solar system with custom GLSL shaders</text><text x="32" y="127" class="sans" font-size="18" fill="#8A93B2">and NASA textures. Runs in the browser.</text><rect x="32" y="158" width="150" height="28" rx="14" fill="none" stroke="#1C2547" stroke-width="1.5"/><text x="107.0" y="177" text-anchor="middle" class="sans" font-size="14" fill="#8A93B2">React Three Fiber</text><rect x="190" y="158" width="113" height="28" rx="14" fill="none" stroke="#1C2547" stroke-width="1.5"/><text x="246.5" y="177" text-anchor="middle" class="sans" font-size="14" fill="#8A93B2">GLSL shaders</text><rect x="311" y="158" width="92" height="28" rx="14" fill="none" stroke="#1C2547" stroke-width="1.5"/><text x="357.0" y="177" text-anchor="middle" class="sans" font-size="14" fill="#8A93B2">Live demo</text><radialGradient id="sun"><stop offset="0" stop-color="#FFE7B0"/><stop offset=".5" stop-color="#FB923C"/><stop offset="1" stop-color="#EC4899" stop-opacity="0"/></radialGradient><ellipse cx="950" cy="100" rx="60" ry="18" fill="none" stroke="#1C2547" stroke-width="1.5"/><circle r="6" fill="#22D3EE" filter="url(#glow)"><animateMotion path="M890,100 A60,18 0 1 1 1010,100 A60,18 0 1 1 890,100" dur="7s" begin="-2.6s" repeatCount="indefinite"/></circle><ellipse cx="950" cy="100" rx="110" ry="32" fill="none" stroke="#1C2547" stroke-width="1.5"/><circle r="8" fill="#8B5CF6" filter="url(#glow)"><animateMotion path="M840,100 A110,32 0 1 1 1060,100 A110,32 0 1 1 840,100" dur="13s" begin="-4.8s" repeatCount="indefinite"/></circle><ellipse cx="950" cy="100" rx="160" ry="46" fill="none" stroke="#1C2547" stroke-width="1.5"/><circle r="5" fill="#EC4899" filter="url(#glow)"><animateMotion path="M790,100 A160,46 0 1 1 1110,100 A160,46 0 1 1 790,100" dur="21s" begin="-7.8s" repeatCount="indefinite"/></circle><ellipse cx="950" cy="100" rx="205" ry="60" fill="none" stroke="#1C2547" stroke-width="1.5"/><circle r="4" fill="#3B82F6" filter="url(#glow)"><animateMotion path="M745,100 A205,60 0 1 1 1155,100 A205,60 0 1 1 745,100" dur="32s" begin="-11.8s" repeatCount="indefinite"/></circle><circle cx="950" cy="100" r="30" fill="url(#sun)"/><circle cx="950" cy="100" r="12" fill="#FFD58A"/>
+</svg>
