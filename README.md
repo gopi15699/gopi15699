@@ -1,6 +1,6 @@
 <a href="https://gopinath.info"><img src="assets/hero.svg" width="100%" alt="Gopinath Natarajan, tech lead and senior full-stack engineer in Chennai, India. Open to remote roles."></a>
 
-Tech lead and senior full-stack engineer (5 years) in Chennai, India. I build React, TypeScript and Node.js products, mostly around **payments** and **AI developer tooling**. **Open to remote contract or full-time roles.**
+I build React, TypeScript and Node.js products, mostly around **payments** and **AI developer tooling**, and lead frontend for a web and mobile product. **Open to remote contract or full-time roles.**
 
 - **Payments:** multi-currency subscriptions on Razorpay and PayU, a gateway abstraction for webhooks and retries, and an in-house wallet with a double-entry ledger, idempotent APIs and row-level locking.
 - **AI-assisted engineering:** agent specs run task by task in Kiro, a code-review agent in CI, an MCP server that gives the team's agents project context, and Python agents on LangChain and LangGraph.
@@ -20,7 +20,9 @@ Tech lead and senior full-stack engineer (5 years) in Chennai, India. I build Re
 <a href="https://solar-system-3d-weld.vercel.app"><img src="assets/card-solar-system-3d.svg" width="99%" alt="solar-system-3d: React Three Fiber solar system with custom GLSL shaders and NASA textures. Live demo."></a>
 </p>
 
-On npm: [device-signal-kit](https://www.npmjs.com/package/device-signal-kit), [envaegis](https://www.npmjs.com/package/envaegis). Source for the 3D demo: [solar-system-3d](https://github.com/gopi15699/solar-system-3d).
+On npm: [device-signal-kit](https://www.npmjs.com/package/device-signal-kit), [envaegis](https://www.npmjs.com/package/envaegis), [api-insight-sdk](https://www.npmjs.com/package/api-insight-sdk). Source for the 3D demo: [solar-system-3d](https://github.com/gopi15699/solar-system-3d).
+
+Most of my day-job work lives in private company repositories, so the contribution graph below shows only open-source and side projects.
 
 ### Stack
 
