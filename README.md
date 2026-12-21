@@ -31,3 +31,5 @@ Most of my day-job work lives in private company repositories, so the contributi
 ### Contact
 
 <a href="https://gopinath.info"><img src="assets/contact.svg" width="99%" alt="Hiring for payments or AI tooling? Visit gopinath.info"></a>
+
+Email me at [hi@gopinath.info](mailto:hi@gopinath.info).
