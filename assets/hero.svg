@@ -42,11 +42,11 @@
   <clipPath id="type0"><rect x="112" y="270" width="0" height="30">
   <animate attributeName="width" values="0;493.8;493.8;0;0" keyTimes="0;0.0542;0.1333;0.1542;1" dur="24s" begin="0s" repeatCount="indefinite"/></rect></clipPath>
 <clipPath id="type1"><rect x="112" y="270" width="0" height="30">
-  <animate attributeName="width" values="0;436.6;436.6;0;0" keyTimes="0;0.0542;0.1333;0.1542;1" dur="24s" begin="4s" repeatCount="indefinite"/></rect></clipPath>
+  <animate attributeName="width" values="0;448.1;448.1;0;0" keyTimes="0;0.0542;0.1333;0.1542;1" dur="24s" begin="4s" repeatCount="indefinite"/></rect></clipPath>
 <clipPath id="type2"><rect x="112" y="270" width="0" height="30">
-  <animate attributeName="width" values="0;379.5;379.5;0;0" keyTimes="0;0.0542;0.1333;0.1542;1" dur="24s" begin="8s" repeatCount="indefinite"/></rect></clipPath>
+  <animate attributeName="width" values="0;390.9;390.9;0;0" keyTimes="0;0.0542;0.1333;0.1542;1" dur="24s" begin="8s" repeatCount="indefinite"/></rect></clipPath>
 <clipPath id="type3"><rect x="112" y="270" width="0" height="30">
-  <animate attributeName="width" values="0;436.6;436.6;0;0" keyTimes="0;0.0542;0.1333;0.1542;1" dur="24s" begin="12s" repeatCount="indefinite"/></rect></clipPath>
+  <animate attributeName="width" values="0;356.6;356.6;0;0" keyTimes="0;0.0542;0.1333;0.1542;1" dur="24s" begin="12s" repeatCount="indefinite"/></rect></clipPath>
 <clipPath id="type4"><rect x="112" y="270" width="0" height="30">
   <animate attributeName="width" values="0;413.8;413.8;0;0" keyTimes="0;0.0542;0.1333;0.1542;1" dur="24s" begin="16s" repeatCount="indefinite"/></rect></clipPath>
 <clipPath id="type5"><rect x="112" y="270" width="0" height="30">
@@ -91,20 +91,20 @@
   <rect x="114" y="275" width="10" height="21" fill="#22D3EE" class="blink">
     <animate attributeName="x" values="114;607.8;607.8;114;114" keyTimes="0;0.0542;0.1333;0.1542;1" dur="24s" begin="0s" repeatCount="indefinite"/>
   </rect></g>
-<text x="112" y="292" class="mono" font-size="19" fill="#C9D1E8" clip-path="url(#type1)">designing a double-entry wallet ledger</text>
+<text x="112" y="292" class="mono" font-size="19" fill="#C9D1E8" clip-path="url(#type1)">building a wallet service in TypeScript</text>
 <g opacity="0"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.1542;0.1550;1" dur="24s" begin="4s" repeatCount="indefinite"/>
   <rect x="114" y="275" width="10" height="21" fill="#22D3EE" class="blink">
-    <animate attributeName="x" values="114;550.6;550.6;114;114" keyTimes="0;0.0542;0.1333;0.1542;1" dur="24s" begin="4s" repeatCount="indefinite"/>
+    <animate attributeName="x" values="114;562.1;562.1;114;114" keyTimes="0;0.0542;0.1333;0.1542;1" dur="24s" begin="4s" repeatCount="indefinite"/>
   </rect></g>
-<text x="112" y="292" class="mono" font-size="19" fill="#C9D1E8" clip-path="url(#type2)">running a code-review agent in CI</text>
+<text x="112" y="292" class="mono" font-size="19" fill="#C9D1E8" clip-path="url(#type2)">testing AI agents with 102 attacks</text>
 <g opacity="0"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.1542;0.1550;1" dur="24s" begin="8s" repeatCount="indefinite"/>
   <rect x="114" y="275" width="10" height="21" fill="#22D3EE" class="blink">
-    <animate attributeName="x" values="114;493.5;493.5;114;114" keyTimes="0;0.0542;0.1333;0.1542;1" dur="24s" begin="8s" repeatCount="indefinite"/>
+    <animate attributeName="x" values="114;504.9;504.9;114;114" keyTimes="0;0.0542;0.1333;0.1542;1" dur="24s" begin="8s" repeatCount="indefinite"/>
   </rect></g>
-<text x="112" y="292" class="mono" font-size="19" fill="#C9D1E8" clip-path="url(#type3)">shipping MCP servers for coding agents</text>
+<text x="112" y="292" class="mono" font-size="19" fill="#C9D1E8" clip-path="url(#type3)">writing specs for coding agents</text>
 <g opacity="0"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.1542;0.1550;1" dur="24s" begin="12s" repeatCount="indefinite"/>
   <rect x="114" y="275" width="10" height="21" fill="#22D3EE" class="blink">
-    <animate attributeName="x" values="114;550.6;550.6;114;114" keyTimes="0;0.0542;0.1333;0.1542;1" dur="24s" begin="12s" repeatCount="indefinite"/>
+    <animate attributeName="x" values="114;470.6;470.6;114;114" keyTimes="0;0.0542;0.1333;0.1542;1" dur="24s" begin="12s" repeatCount="indefinite"/>
   </rect></g>
 <text x="112" y="292" class="mono" font-size="19" fill="#C9D1E8" clip-path="url(#type4)">scaling React to millions of records</text>
 <g opacity="0"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.1542;0.1550;1" dur="24s" begin="16s" repeatCount="indefinite"/>

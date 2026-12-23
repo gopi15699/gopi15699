@@ -2,8 +2,8 @@
 
 I build React, TypeScript and Node.js products, mostly around **payments** and **AI developer tooling**, and lead frontend for a web and mobile product. **Open to remote contract or full-time roles.**
 
-- **Payments:** multi-currency subscriptions on Razorpay and PayU, a gateway abstraction for webhooks and retries, and an in-house wallet with a double-entry ledger, idempotent APIs and row-level locking.
-- **AI-assisted engineering:** agent specs run task by task in Kiro, a code-review agent in CI, an MCP server that gives the team's agents project context, and Python agents on LangChain and LangGraph.
+- **Payments:** multi-currency subscriptions on Razorpay and PayU, a gateway abstraction for webhooks and retries, and a wallet service I designed and mostly wrote. It is live for international customers, and a repeated request can't move money twice.
+- **AI-assisted engineering:** specs that coding agents follow task by task in Kiro, and AskoPay, a Python project in early development that limits what an AI agent can spend and is tested with 102 scripted attacks. I also prototype with LangChain and LangGraph.
 - **Frontend at scale:** a React/TypeScript family-tree app with millions of records, a shared component library used across product teams, and a Next.js 16 App Router rebuild with Playwright and axe-core checks.
 
 ### Open source I maintain
@@ -26,7 +26,7 @@ Most of my day-job work lives in private company repositories, so the contributi
 
 ### Stack
 
-<img src="assets/stack.svg" width="99%" alt="Stack: TypeScript, JavaScript, Python, React 19, Next.js 16, React Native, Redux Toolkit, Tailwind CSS, Three.js, React Three Fiber, GSAP, Framer Motion, Node.js, Express, GraphQL, REST, WebSockets, Claude Code, Kiro, MCP servers, LangChain, LangGraph, Amazon Q, Razorpay, PayU, MongoDB, Redis, AWS Lambda, S3, Docker, Vercel, GitHub Actions, Playwright, Jest, Vitest">
+<img src="assets/stack.svg" width="99%" alt="Stack: TypeScript, JavaScript, Python, React 19, Next.js 16, React Native, Redux Toolkit, Tailwind CSS, Three.js, React Three Fiber, GSAP, Framer Motion, Node.js, Express, GraphQL, REST, WebSockets, Claude Code, Kiro, MCP, LangChain, LangGraph, Amazon Q, Razorpay, PayU, MongoDB, Redis, AWS Lambda, S3, Docker, Vercel, GitHub Actions, Playwright, Jest, Vitest">
 
 ### Contact
 

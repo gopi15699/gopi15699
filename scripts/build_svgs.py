@@ -78,9 +78,9 @@ def hero():
     # typing line
     phrases = [
         "building payment rails on Razorpay and PayU",
-        "designing a double-entry wallet ledger",
-        "running a code-review agent in CI",
-        "shipping MCP servers for coding agents",
+        "building a wallet service in TypeScript",
+        "testing AI agents with 102 attacks",
+        "writing specs for coding agents",
         "scaling React to millions of records",
         "rebuilding a web app on Next.js 16",
     ]
@@ -292,7 +292,7 @@ def stack():
         ["TypeScript", "JavaScript", "Python", "React 19", "Next.js 16", "React Native", "Redux Toolkit",
          "Tailwind CSS", "Three.js", "React Three Fiber", "GSAP", "Framer Motion", "Node.js", "Express",
          "GraphQL", "REST", "WebSockets"],
-        ["Claude Code", "Kiro", "MCP servers", "LangChain", "LangGraph", "Amazon Q", "Razorpay", "PayU",
+        ["Claude Code", "Kiro", "MCP", "LangChain", "LangGraph", "Amazon Q", "Razorpay", "PayU",
          "MongoDB", "Redis", "AWS Lambda", "S3", "Docker", "Vercel", "GitHub Actions", "Playwright", "Jest", "Vitest"],
     ]
     colors = [CYAN, BLUE, VIOLET, MAGENTA, EMBER]
